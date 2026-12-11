@@ -1,43 +1,78 @@
 ## Hi there 👋
+# Hi, I'm Akshaya B👋
 
-# Hi there 👋 I'm Akshaya!
+### Artificial Intelligence & Data Science Student | Aspiring Data Analyst
 
-🎓 Artificial Intelligence and Data Science Student
+Welcome to my GitHub profile!
 
-🌱 Currently Learning Python and Data Analytics.
+I am an enthusiastic student interested in Data Analytics, Python Programming, Artificial Intelligence, and Machine Learning. I enjoy learning new technologies and building practical projects to improve my technical skills.
 
-💻 Interested in Data Science, AI and Machine Learning.
+---
 
-📚 Passionate about Learning New Technologies.
+## 🎓 Education
 
-## Technical Skills
+**Artificial Intelligence and Data Science**  
+Engineering Student
+
+---
+
+## 💻 Technical Skills
 
 - Python
 - SQL
-- Excel
+- Microsoft Excel
 - HTML
 - CSS
 
-## Currently Learning
+---
+
+## 🛠️ Tools & Technologies
+
+- Visual Studio Code
+- Jupyter Notebook
+- GitHub
+- Microsoft Excel
+
+---
+
+## 📚 Currently Learning
 
 - Python Programming
 - Data Analytics
+- SQL
 - Machine Learning
+- Data Visualization
 
-## Connect With Me
+---
 
-- LinkedIn
-- GitHub<!--
-**akshaya06balaji/akshaya06balaji** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Projects
 
-Here are some ideas to get you started:
+**1. AgriPulse – Agriculture Market Intelligence System**
+- Agriculture market trend analysis.
+- Crop price prediction.
+- Market price comparison.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**2. Python Programming**
+- Basic Python programs.
+- Problem-solving exercises.
+- Programming practice.
+
+---
+
+## 🎯 Career Objective
+
+To continuously improve my technical and analytical skills and build innovative, data-driven solutions.
+
+---
+
+## 🌐 Connect With Me
+
+- LinkedIn: Add your profile link
+- GitHub: Add your profile link
+
+---
+
+⭐ Thank you for visiting my profile!
+
+
+
